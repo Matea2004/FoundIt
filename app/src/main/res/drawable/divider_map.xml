@@ -1,0 +1,6 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="74dp">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/separator" />
+        <size android:height="0.7dp" />
+    </shape>
+</inset>

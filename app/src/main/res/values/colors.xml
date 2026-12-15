@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surfaces -->
+    <color name="bg">#F2F2F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="fill">#E9E9EE</color>
+    <color name="separator">#E2E2E7</color>
+
+    <!-- Text -->
+    <color name="label">#111114</color>
+    <color name="label_secondary">#7C7C82</color>
+    <color name="label_tertiary">#B4B4BA</color>
+
+    <!-- Brand -->
+    <color name="primary">#007AFF</color>
+    <color name="primary_tint">#E5F0FF</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Report status -->
+    <color name="lost">#E5352B</color>
+    <color name="lost_tint">#FDE8E7</color>
+    <color name="found">#1F9D45</color>
+    <color name="found_tint">#E2F5E7</color>
+    <color name="returned">#5856D6</color>
+    <color name="returned_tint">#ECEBFB</color>
+    <color name="glass">#E6FFFFFF</color>
+
+    <!-- Segmented control and settings-style icon badges -->
+    <color name="segment_thumb">#FFFFFF</color>
+    <color name="icon_orange">#FF9500</color>
+    <color name="icon_teal">#30B0C7</color>
+    <color name="icon_gray">#8E8E93</color>
+
+    <!-- Map -->
+    <color name="bubble">#FFFFFF</color>
+    <color name="grabber">#C7C7CC</color>
+
+    <!-- Sign-in and register: white text over the dark aerial photo (same in light and dark mode) -->
+    <color name="photo_backdrop">#000000</color>
+    <color name="photo_dim">#1F000000</color>
+    <color name="on_photo_hint">#99FFFFFF</color>
+    <color name="on_photo_line">#26FFFFFF</color>
+    <color name="on_photo_ripple">#33FFFFFF</color>
+    <color name="text_shadow">#99000000</color>
+    <color name="line_shadow">#66000000</color>
+    <color name="ink">#111114</color>
+</resources>

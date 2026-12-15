@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Big square action button on the details screen: icon above the label -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.FoundIt.Card"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/actionLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawablePadding="6dp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingTop="14dp"
+        android:paddingBottom="12dp"
+        android:textColor="@color/primary"
+        android:textSize="13sp" />
+</com.google.android.material.card.MaterialCardView>

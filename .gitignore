@@ -1,0 +1,39 @@
+# Gradle and build output
+.gradle/
+build/
+build.nosync/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE files (Android Studio recreates them)
+.idea/
+*.iml
+.navigation/
+
+# Local configuration, API keys and credentials (never commit these)
+local.properties
+maps.properties
+secrets.properties
+*.keystore
+*.jks
+keystore.properties
+google-services.json
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

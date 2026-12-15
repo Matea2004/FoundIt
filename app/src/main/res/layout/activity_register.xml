@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A FrameLayout rather than merge: the root needs an id for the insets listener and the animation's geometry -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    tools:ignore="MergeRootFrame"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <include layout="@layout/view_auth_backdrop" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_login_fade" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="bottom"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="16dp">
+
+            <include layout="@layout/view_auth_brand" />
+
+            <TextView
+                style="@style/Text.AuthHeadline"
+                android:text="@string/register_headline" />
+
+            <TextView
+                style="@style/Text.AuthSub"
+                android:text="@string/register_sub" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:background="@drawable/bg_login_card"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/fullName"
+                    style="@style/Widget.FoundIt.LoginField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints="name"
+                    android:hint="@string/full_name"
+                    android:inputType="textPersonName|textCapWords"
+                    android:maxLength="60"
+                    android:maxLines="1" />
+
+                <View style="@style/Widget.FoundIt.LoginDivider" />
+
+                <EditText
+                    android:id="@+id/email"
+                    style="@style/Widget.FoundIt.LoginField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints="emailAddress"
+                    android:hint="@string/email"
+                    android:inputType="textEmailAddress"
+                    android:maxLines="1" />
+
+                <View style="@style/Widget.FoundIt.LoginDivider" />
+
+                <EditText
+                    android:id="@+id/phone"
+                    style="@style/Widget.FoundIt.LoginField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints="phone"
+                    android:hint="@string/hint_phone_optional"
+                    android:inputType="phone"
+                    android:maxLength="24"
+                    android:maxLines="1" />
+
+                <View style="@style/Widget.FoundIt.LoginDivider" />
+
+                <EditText
+                    android:id="@+id/password"
+                    style="@style/Widget.FoundIt.LoginField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints="newPassword"
+                    android:hint="@string/password"
+                    android:inputType="textPassword"
+                    android:maxLines="1" />
+
+                <View style="@style/Widget.FoundIt.LoginDivider" />
+
+                <EditText
+                    android:id="@+id/confirmPassword"
+                    style="@style/Widget.FoundIt.LoginField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autofillHints="newPassword"
+                    android:hint="@string/confirm_password"
+                    android:imeOptions="actionDone"
+                    android:inputType="textPassword"
+                    android:maxLines="1" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/registerButton"
+                style="@style/Widget.FoundIt.Button.Light"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/create_account" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/loginLink"
+                style="@style/Widget.FoundIt.Button.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/have_account"
+                android:textColor="@android:color/white"
+                app:rippleColor="@color/on_photo_ripple" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

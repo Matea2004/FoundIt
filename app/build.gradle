@@ -1,0 +1,84 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Build output in a folder iCloud does not sync (see the root build.gradle).
+layout.buildDirectory = file('build.nosync')
+
+// Google Maps API key. Read from maps.properties (shared in the zip, not in git),
+// or from local.properties if someone wants to use their own key:
+//   MAPS_API_KEY=your-key-here
+def readKey = { String fileName ->
+    def file = rootProject.file(fileName)
+    if (!file.exists()) return ''
+    def props = new Properties()
+    file.withInputStream { props.load(it) }
+    return props.getProperty('MAPS_API_KEY', '').trim()
+}
+def mapsApiKey = readKey('local.properties') ?: readKey('maps.properties')
+
+android {
+    namespace = 'com.example.foundit'
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = 'com.example.foundit'
+        minSdk = 24
+        targetSdk = 35
+        versionCode = 4
+        versionName = '1.0'
+
+        manifestPlaceholders = [MAPS_API_KEY: mapsApiKey ? mapsApiKey : 'MISSING_MAPS_API_KEY']
+        buildConfigField 'boolean', 'HAS_MAPS_KEY', mapsApiKey ? 'true' : 'false'
+    }
+
+    buildTypes {
+        release {
+            // R8 removes unused code and resources from the release APK only.
+            minifyEnabled = true
+            shrinkResources = true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.activity:activity:1.9.3'
+    implementation 'androidx.fragment:fragment:1.8.5'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.2.0'
+
+    // Material Components: cards, chips, bottom navigation, buttons, date picker, dialogs
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // Google Maps: the map tab, the home map preview, custom pins
+    implementation 'com.google.android.gms:play-services-maps:19.0.0'
+
+    // Fused Location Provider: the user's current location
+    implementation 'com.google.android.gms:play-services-location:21.3.0'
+
+    // Glide: loads item photos efficiently into list rows and the details screen
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+
+    // Unit tests for the plain-Java logic (filters, date ranges, phone numbers, formatting)
+    testImplementation 'junit:junit:4.13.2'
+}
+
+// Keep Kotlin stdlib artifacts aligned across AndroidX transitive dependencies.
+configurations.configureEach {
+    resolutionStrategy.eachDependency { details ->
+        if (details.requested.group == 'org.jetbrains.kotlin' && details.requested.name.startsWith('kotlin-stdlib')) {
+            details.useVersion '1.8.22'
+        }
+    }
+}

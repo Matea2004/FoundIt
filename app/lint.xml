@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Extra lint checks for this project (lint runs with: gradlew lintDebug) -->
+<lint>
+    <!-- Off by default in lint; on here so view ids nobody uses get reported too -->
+    <issue id="UnusedIds" severity="warning" />
+</lint>

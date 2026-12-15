@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/tab_home" />
+    <item
+        android:id="@+id/nav_lost"
+        android:icon="@drawable/ic_lost"
+        android:title="@string/tab_lost" />
+    <item
+        android:id="@+id/nav_found"
+        android:icon="@drawable/ic_found"
+        android:title="@string/tab_found" />
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_map"
+        android:title="@string/tab_map" />
+</menu>

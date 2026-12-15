@@ -1,0 +1,19 @@
+Photos used for the example reports in Found It.
+All were resized and converted to WebP; nothing else was changed.
+
+backpack.webp    "Backpack Bag" by Kristin Hardwick, CC0 1.0
+                 https://stocksnap.io/photo/backpack-bag-7VXPY1OCJK
+wallet.webp      "A black leather wallet is placed on a light-colored surface." by Rashed Hossain, CC0 1.0
+                 https://wordpress.org/photos/photo/2036a1d3e5/
+handbag.webp     "A dark leather handbag ... in a sunlit cafe" by Alina Kakshapati, CC0 1.0
+                 https://wordpress.org/photos/photo/85468db960/
+phone.webp       "Iphone Smartphone" by Negative Space, CC0 1.0
+                 https://stocksnap.io/photo/iphone-smartphone-AQZQ7RGC7R
+keys.webp        "my keys!" by conall.., CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+                 https://www.flickr.com/photos/16176711@N02/54239586667
+earbuds.webp     "Fairphone True Wireless Earbuds with Charging Case" by Fairphone,
+                 CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); this resized copy is under the same license
+                 https://www.flickr.com/photos/60295192@N08/51548822927
+sunglasses.webp  "Sunglasses on the ground close up with blurry background" by Ivan Radic,
+                 CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+                 https://www.flickr.com/photos/26344495@N05/51363949295

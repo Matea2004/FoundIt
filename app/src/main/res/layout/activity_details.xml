@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header: the photo, or a large category icon on a tinted background -->
+            <FrameLayout
+                android:id="@+id/header"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/details_header_height">
+
+                <ImageView
+                    android:id="@+id/headerIcon"
+                    android:layout_width="104dp"
+                    android:layout_height="104dp"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="12dp"
+                    android:importantForAccessibility="no" />
+
+                <ImageView
+                    android:id="@+id/headerPhoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+                <View
+                    android:id="@+id/headerScrim"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:background="@drawable/scrim_top"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+            <!-- Content sheet overlapping the header -->
+            <LinearLayout
+                android:id="@+id/sheet"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="-28dp"
+                android:background="@drawable/bg_sheet"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingTop="24dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="32dp">
+
+                <TextView
+                    android:id="@+id/detailStatus"
+                    style="@style/Text.Pill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp" />
+
+                <TextView
+                    android:id="@+id/detailTitle"
+                    style="@style/Text.LargeTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp" />
+
+                <TextView
+                    android:id="@+id/detailSubtitle"
+                    style="@style/Text.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp" />
+
+                <!-- Directions, plus Contact (other people's reports) or Mark Returned (your own) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:divider="@drawable/space_10"
+                    android:orientation="horizontal"
+                    android:showDividers="middle">
+
+                    <include
+                        android:id="@+id/actionDirections"
+                        layout="@layout/view_action_tile" />
+
+                    <include
+                        android:id="@+id/actionContact"
+                        layout="@layout/view_action_tile"
+                        android:visibility="gone" />
+
+                    <include
+                        android:id="@+id/actionReturned"
+                        layout="@layout/view_action_tile"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <!-- Contact the person who posted it (other people's reports) -->
+                <TextView
+                    android:id="@+id/contactHeader"
+                    style="@style/Widget.FoundIt.SectionHeader"
+                    android:visibility="gone" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/contactCard"
+                    style="@style/Widget.FoundIt.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:baselineAligned="false"
+                            android:orientation="horizontal">
+
+                            <FrameLayout
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_avatar">
+
+                                <TextView
+                                    android:id="@+id/contactInitials"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="17sp"
+                                    android:textStyle="bold" />
+                            </FrameLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:id="@+id/contactName"
+                                    style="@style/Text.Headline"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content" />
+
+                                <TextView
+                                    android:id="@+id/contactRole"
+                                    style="@style/Text.Footnote"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/contactPhone"
+                            style="@style/Widget.FoundIt.ContactLine"
+                            app:drawableStartCompat="@drawable/ic_phone" />
+
+                        <TextView
+                            android:id="@+id/contactEmail"
+                            style="@style/Widget.FoundIt.ContactLine"
+                            app:drawableStartCompat="@drawable/ic_mail" />
+
+                        <LinearLayout
+                            android:id="@+id/contactActions"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:divider="@drawable/space_10"
+                            android:orientation="horizontal"
+                            android:showDividers="middle">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/contactCall"
+                                style="@style/Widget.FoundIt.Button.Contact"
+                                android:text="@string/contact_call"
+                                app:icon="@drawable/ic_phone" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/contactSms"
+                                style="@style/Widget.FoundIt.Button.Contact"
+                                android:text="@string/contact_sms"
+                                app:icon="@drawable/ic_sms" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/contactMail"
+                                style="@style/Widget.FoundIt.Button.Contact"
+                                android:text="@string/contact_email"
+                                app:icon="@drawable/ic_mail" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/contactNote"
+                            style="@style/Text.Footnote"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Shown instead of the contact options on your own report -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/ownCard"
+                    style="@style/Widget.FoundIt.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal"
+                        android:padding="16dp">
+
+                        <FrameLayout
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:background="@drawable/bg_circle"
+                            android:backgroundTint="@color/primary_tint">
+
+                            <ImageView
+                                android:layout_width="22dp"
+                                android:layout_height="22dp"
+                                android:layout_gravity="center"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/ic_person"
+                                app:tint="@color/primary" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="14dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Text.Headline"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/own_report" />
+
+                            <TextView
+                                android:id="@+id/ownText"
+                                style="@style/Text.Footnote"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    style="@style/Widget.FoundIt.SectionHeader"
+                    android:text="@string/section_details" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.FoundIt.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:divider="@drawable/divider_inset"
+                        android:orientation="vertical"
+                        android:showDividers="middle">
+
+                        <include
+                            android:id="@+id/rowCategory"
+                            layout="@layout/view_detail_row" />
+
+                        <include
+                            android:id="@+id/rowDate"
+                            layout="@layout/view_detail_row" />
+
+                        <include
+                            android:id="@+id/rowLocation"
+                            layout="@layout/view_detail_row" />
+
+                        <include
+                            android:id="@+id/rowCoordinates"
+                            layout="@layout/view_detail_row" />
+
+                        <include
+                            android:id="@+id/rowReporter"
+                            layout="@layout/view_detail_row" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    style="@style/Widget.FoundIt.SectionHeader"
+                    android:text="@string/section_description" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.FoundIt.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/detailDescription"
+                        style="@style/Text.Body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="3dp"
+                        android:padding="16dp"
+                        android:textIsSelectable="true" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Only the person who posted the report can change it -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/editButton"
+                    style="@style/Widget.FoundIt.Button.Tonal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:text="@string/edit_report"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_edit"
+                    app:iconSize="20dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/deleteButton"
+                    style="@style/Widget.FoundIt.Button.Destructive"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/delete_report"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Fades in behind the status bar once the content scrolls under it -->
+    <View
+        android:id="@+id/statusBarBg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="@color/bg" />
+
+    <!-- Floating back button over the header -->
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_glass_circle"
+        android:contentDescription="@string/back"
+        android:src="@drawable/ic_arrow_back"
+        app:tint="@color/label" />
+</merge>

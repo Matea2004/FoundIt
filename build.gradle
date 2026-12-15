@@ -1,0 +1,8 @@
+plugins {
+    id 'com.android.application' version '8.13.0' apply false
+}
+
+// This project lives in an iCloud-synced folder. iCloud creates duplicate files such as
+// "activity_details 2.xml" inside build folders, which breaks the Android build.
+// iCloud skips folders whose names end in ".nosync", so build output goes there instead.
+layout.buildDirectory = file('build.nosync')

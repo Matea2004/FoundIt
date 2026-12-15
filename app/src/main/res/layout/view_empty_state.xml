@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "No reports" message; with filters on, it offers to clear them -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal"
+    android:layout_marginTop="56dp"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="40dp"
+    android:paddingEnd="40dp"
+    android:visibility="gone">
+
+    <ImageView
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_search"
+        app:tint="@color/label_tertiary" />
+
+    <TextView
+        android:id="@+id/emptyTitle"
+        style="@style/Text.Headline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center"
+        android:text="@string/empty_title" />
+
+    <TextView
+        android:id="@+id/emptyText"
+        style="@style/Text.Secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/empty_text" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/emptyClear"
+        style="@style/Widget.FoundIt.Button.Tonal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:minHeight="44dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:text="@string/filter_clear"
+        android:textSize="15sp"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#000000</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="fill">#2C2C2E</color>
+    <color name="separator">#38383A</color>
+
+    <color name="label">#FFFFFF</color>
+    <color name="label_secondary">#98989F</color>
+    <color name="label_tertiary">#5A5A5F</color>
+
+    <color name="primary">#0A84FF</color>
+    <color name="primary_tint">#0F2A4A</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="lost">#FF6961</color>
+    <color name="lost_tint">#3B1715</color>
+    <color name="found">#30D158</color>
+    <color name="found_tint">#0F3019</color>
+    <color name="returned">#8E8CFF</color>
+    <color name="returned_tint">#24234A</color>
+    <color name="glass">#D92C2C2E</color>
+
+    <!-- Segmented control and settings-style icon badges -->
+    <color name="segment_thumb">#5A5A5F</color>
+    <color name="icon_orange">#FF9F0A</color>
+    <color name="icon_teal">#40C8E0</color>
+    <color name="icon_gray">#8E8E93</color>
+
+    <!-- Map -->
+    <color name="bubble">#2C2C2E</color>
+    <color name="grabber">#5A5A5F</color>
+</resources>

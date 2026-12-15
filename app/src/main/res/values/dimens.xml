@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Photo sizes: Glide loads photos at exactly these sizes -->
+    <dimen name="row_photo">60dp</dimen>
+    <dimen name="map_row_photo">44dp</dimen>
+    <dimen name="map_detail_photo">52dp</dimen>
+    <dimen name="recent_card_width">158dp</dimen>
+    <dimen name="recent_photo_height">112dp</dimen>
+    <dimen name="details_header_height">340dp</dimen>
+
+    <!-- Map -->
+    <dimen name="map_control_size">46dp</dimen>
+    <dimen name="map_sheet_peek">250dp</dimen>
+</resources>

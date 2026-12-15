@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Found It</string>
+
+    <!-- Shared -->
+    <string name="dot_separated">%1$s · %2$s</string>
+    <string name="dot_prefix">" · "</string>
+    <string name="no_initials">?</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+
+    <!-- Login / register -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full name</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="hint_phone_optional">Phone (optional)</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="have_account">I already have an account</string>
+    <string name="demo_note">Demo version: your account is stored only on this device.</string>
+    <string name="error_fill_login">Enter your email and password.</string>
+    <string name="error_bad_login">Email or password is incorrect. New here? Create an account.</string>
+    <string name="error_name">Enter your name</string>
+    <string name="error_email_empty">Enter your email</string>
+    <string name="error_email">Enter a valid email address</string>
+    <plurals name="error_password_short">
+        <item quantity="one">Use at least %d character</item>
+        <item quantity="other">Use at least %d characters</item>
+    </plurals>
+    <string name="error_password_match">Passwords don\'t match</string>
+    <string name="error_phone">Use digits and spaces, with an optional + at the start (6 to 15 digits)</string>
+
+    <!-- Tabs and toolbar -->
+    <string name="tab_home">Home</string>
+    <string name="tab_lost">Lost</string>
+    <string name="tab_found">Found</string>
+    <string name="tab_map">Map</string>
+    <string name="title_lost">Lost Items</string>
+    <string name="title_found">Found Items</string>
+    <string name="action_add">New report</string>
+    <string name="action_profile">Profile</string>
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_switch_found">Switch to Found Items</string>
+    <string name="action_switch_lost">Switch to Lost Items</string>
+
+    <!-- Lists -->
+    <string name="search_hint">Search name, category or place</string>
+    <string name="section_lost">Still Missing</string>
+    <string name="section_found">Waiting for Owners</string>
+    <string name="empty_title">No reports yet</string>
+    <string name="empty_text">Tap + to report something you lost or found.</string>
+    <string name="empty_filtered_title">No reports match these filters</string>
+    <string name="empty_filtered_text">Try other words, categories or dates.</string>
+    <string name="status_lost">Lost</string>
+    <string name="status_found">Found</string>
+    <string name="status_returned">Returned</string>
+    <plurals name="report_count">
+        <item quantity="one">%d report</item>
+        <item quantity="other">%d reports</item>
+    </plurals>
+
+    <!-- Filters -->
+    <string name="filter_title">Filter</string>
+    <string name="filter_reset">Reset</string>
+    <string name="filter_apply">Show Results</string>
+    <string name="filter_all_categories">All</string>
+    <string name="filter_hint_all">Showing every category.</string>
+    <plurals name="filter_hint_some">
+        <item quantity="one">%d category selected.</item>
+        <item quantity="other">%d categories selected.</item>
+    </plurals>
+    <string name="filter_section_date">Date lost or found</string>
+    <string name="filter_date_hint">Uses the day the item was lost or found, not when it was posted.</string>
+    <string name="date_any">Any time</string>
+    <string name="date_today">Today</string>
+    <string name="date_last_7">Last 7 days</string>
+    <string name="date_last_30">Last 30 days</string>
+    <string name="date_custom">Custom range…</string>
+    <string name="date_range_title">Lost or found between</string>
+    <string name="filter_chip_query">“%s”</string>
+    <string name="filter_clear_all">Clear all</string>
+    <string name="filter_clear">Clear Filters</string>
+    <string name="remove_filter">Remove filter: %s</string>
+
+    <!-- Location -->
+    <string name="location_unavailable">Couldn\'t get your location. Check that location is turned on.</string>
+    <string name="location_permission_needed">No location access, so the map can\'t show where you are.</string>
+    <string name="location_permission_denied_form">No location access. Pick on Map or type the address instead.</string>
+
+    <!-- Details -->
+    <string name="action_directions">Directions</string>
+    <string name="action_contact">Contact</string>
+    <string name="action_mark_returned">Mark Returned</string>
+    <string name="action_undo_returned">Returned. Tap to undo.</string>
+    <string name="action_returned">Returned</string>
+    <string name="section_details">Details</string>
+    <string name="section_description">Description</string>
+    <string name="row_category">Category</string>
+    <string name="row_date">Date</string>
+    <string name="row_date_lost">Date lost</string>
+    <string name="row_date_found">Date found</string>
+    <string name="row_location">Location</string>
+    <string name="row_coordinates">Coordinates</string>
+    <string name="row_reporter">Reported by</string>
+    <string name="no_description">No description added.</string>
+    <string name="edit_report">Edit Report</string>
+    <string name="delete_report">Delete Report</string>
+    <string name="delete_title">Delete this report?</string>
+    <string name="delete_message">The report and its photo will be removed. This can\'t be undone.</string>
+    <string name="report_deleted">Report deleted</string>
+    <string name="marked_returned">Marked as returned</string>
+    <string name="marked_not_returned">Marked as not returned</string>
+    <string name="no_maps_app">No maps app found on this device.</string>
+    <string name="community">Found It user</string>
+    <string name="not_your_report">Only the person who posted a report can edit it.</string>
+
+    <!-- Contact between the owner and the finder -->
+    <string name="contact_header_owner">Found it? Contact the owner</string>
+    <string name="contact_header_finder">Is it yours? Contact the finder</string>
+    <string name="contact_role_owner">Lost this item</string>
+    <string name="contact_role_finder">Found this item</string>
+    <string name="contact_call">Call</string>
+    <string name="contact_sms">Message</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_note">Opens your dialer, messages or email app with a message ready to send. There is no chat inside Found It.</string>
+    <string name="no_contact">The person who posted this didn\'t leave contact details.</string>
+    <string name="contact_subject">Found It: %s</string>
+    <string name="contact_message_found_it">Hi %1$s, I think I found the %2$s you lost (%3$s, %4$s). I saw your report on Found It.</string>
+    <string name="contact_message_its_mine">Hi %1$s, I think the %2$s you found (%3$s, %4$s) is mine. I saw your report on Found It.</string>
+    <string name="copied_phone">No app on this phone can open that, so %s was copied to the clipboard.</string>
+    <string name="copied_email">No email app on this phone, so %s was copied to the clipboard.</string>
+    <string name="own_report">This is your report</string>
+    <string name="own_report_reach_both">People who recognise it can call or text %1$s, or email %2$s.</string>
+    <string name="own_report_reach_email">People who recognise it can email %s. Add a phone number to let them call or text you.</string>
+
+    <!-- Report form -->
+    <string name="new_report">New Report</string>
+    <string name="edit_report_title">Edit Report</string>
+    <string name="segment_lost">I lost something</string>
+    <string name="segment_found">I found something</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="add_photo_hint">Take a photo or choose one from your gallery</string>
+    <string name="photo_source_title">Add a Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_gallery">Choose from Gallery</string>
+    <string name="no_camera_app">No camera app found. Choose a photo from the gallery.</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="section_item">Item</string>
+    <string name="section_category">Category</string>
+    <string name="section_when_where">When and Where</string>
+    <string name="section_contact">Contact</string>
+    <string name="hint_title">Name, e.g. Black backpack</string>
+    <string name="hint_description">Description: colour, brand, marks</string>
+    <string name="hint_location">Address or place</string>
+    <string name="hint_contact_phone">Contact phone (optional)</string>
+    <string name="contact_phone_hint">Shown on the report so people can call or text you. Your email is always shown.</string>
+    <string name="use_current_location">Use Current Location</string>
+    <string name="pick_on_map">Pick on Map</string>
+    <string name="coordinates_attached">Pinned at %s</string>
+    <string name="clear_coordinates">Remove pin</string>
+    <string name="location_privacy">Your location is only used to mark where the item was lost or found.</string>
+    <string name="post_report">Post Report</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="date_picker_title">When did it happen?</string>
+    <string name="error_title">Add a name for the item</string>
+    <string name="error_category">Choose a category</string>
+    <string name="error_location">Add where it was lost or found</string>
+    <string name="report_posted">Report posted</string>
+    <string name="report_updated">Changes saved</string>
+    <string name="photo_failed">Couldn\'t import that photo. Try another one.</string>
+    <string name="save_failed">Couldn\'t save the report. Please try again.</string>
+
+    <!-- Pick a location on the map -->
+    <string name="pick_hint">Move the map so the pin marks the spot</string>
+    <string name="pick_confirm">Use This Location</string>
+    <string name="pick_moving">Moving…</string>
+    <string name="pick_looking_up">Finding the address…</string>
+    <string name="pick_no_address">No address found here. The pin is saved as coordinates.</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning, %s</string>
+    <string name="greeting_afternoon">Good afternoon, %s</string>
+    <string name="greeting_evening">Good evening, %s</string>
+    <string name="near_you">Near you</string>
+    <plurals name="reports_nearby">
+        <item quantity="one">%d report within 2 km</item>
+        <item quantity="other">%d reports within 2 km</item>
+    </plurals>
+    <plurals name="reports_on_map">
+        <item quantity="one">%d report on the map</item>
+        <item quantity="other">%d reports on the map</item>
+    </plurals>
+    <string name="home_report_section">Report something</string>
+    <string name="home_lost_title">I lost something</string>
+    <string name="home_lost_sub">Let people nearby keep an eye out</string>
+    <string name="home_found_title">I found something</string>
+    <string name="home_found_sub">Help it get back to its owner</string>
+    <string name="home_recent">Just reported</string>
+    <plurals name="home_returned">
+        <item quantity="one">%d item is back with its owner</item>
+        <item quantity="other">%d items are back with their owners</item>
+    </plurals>
+    <string name="home_returned_none">Nothing returned yet</string>
+    <string name="home_returned_sub">Got yours back? Mark it as returned so others know.</string>
+
+    <!-- Map -->
+    <string name="map_sheet_title">Reports</string>
+    <string name="filter_all">All</string>
+    <string name="filter_lost">Lost</string>
+    <string name="filter_found">Found</string>
+    <string name="map_no_position">This report doesn\'t have a map position yet.</string>
+    <string name="view_details">Details</string>
+    <string name="reported_when">Reported %s</string>
+    <string name="reported_on">Reported on %s</string>
+    <string name="distance_away">%s away</string>
+    <string name="show_all">Show all reports</string>
+    <string name="my_location">My location</string>
+    <string name="map_key_missing">Map tiles need a Google Maps API key. See README.</string>
+    <string name="close_item">Close</string>
+
+    <!-- Login animation -->
+    <string name="login_headline">Lost it? Someone\nnearby found it.</string>
+    <string name="login_sub">See every lost and found report around you on one map.</string>
+    <string name="returned_badge">Returned to owner</string>
+    <string name="story_lost">Someone loses their %s</string>
+    <string name="story_found">Someone nearby finds it</string>
+    <string name="story_returned">It\'s back with its owner</string>
+    <string name="story_lost_bubble">Lost · just now</string>
+    <string name="story_found_bubble">Found · %s away</string>
+    <string name="story_wallet">wallet</string>
+    <string name="story_phone">phone</string>
+    <string name="story_backpack">backpack</string>
+    <string name="story_keychain">keychain</string>
+    <string name="register_headline">Create your\naccount</string>
+    <string name="register_sub">It takes a minute. Your account stays on this device.</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile_title">Edit profile</string>
+    <string name="profile_phone_hint">New reports use this number, so people can call or text you. You can change it on each report.</string>
+    <string name="stat_my_reports">Your Reports</string>
+    <string name="stat_my_returned">Returned</string>
+    <string name="section_account">Account</string>
+    <string name="row_phone">Phone</string>
+    <string name="not_set">Not set</string>
+    <string name="row_location_access">Location access</string>
+    <string name="allowed">Allowed</string>
+    <string name="not_allowed">Not allowed</string>
+    <string name="row_version">Version</string>
+    <string name="section_my_reports">My Reports</string>
+    <string name="my_reports_empty_title">No reports yet</string>
+    <string name="my_reports_empty_text">Reports you post appear here.</string>
+    <string name="sign_out">Sign Out</string>
+</resources>
